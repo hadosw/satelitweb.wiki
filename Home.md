@@ -1,1 +1,1 @@
-Welcome to the satelitweb wiki!
+Selamat Datang di Satelitweb.com
